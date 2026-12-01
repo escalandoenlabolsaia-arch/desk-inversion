@@ -1,30 +1,44 @@
 {
   "version": 1,
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-01",
   "corrida_ok": true,
-  "embudo": "entrada 11/177 | setups 1 | vigilancia 1 | sectores 0",
-  "setups": [
+  "embudo": "entrada 14/177 | setups 0 | vigilancia 4 | sectores 0",
+  "setups": [],
+  "vigilancia": [
+    {
+      "ticker": "XOM",
+      "sector": "Energy",
+      "precio": 161.5,
+      "rsi": 43.2,
+      "rsi_dias": 4,
+      "macd_dias": null,
+      "n_fondos": 0
+    },
+    {
+      "ticker": "VRTX",
+      "sector": "Healthcare",
+      "precio": 517.73,
+      "rsi": 43.8,
+      "rsi_dias": null,
+      "macd_dias": 2,
+      "n_fondos": 0
+    },
+    {
+      "ticker": "VLO",
+      "sector": "Energy",
+      "precio": 339.65,
+      "rsi": 40.6,
+      "rsi_dias": 1,
+      "macd_dias": null,
+      "n_fondos": 0
+    },
     {
       "ticker": "PLTR",
       "sector": "Technology",
-      "precio": 172.17,
-      "rsi": 51.5,
-      "rsi_dias": 4,
-      "macd_dias": 1,
-      "vol_ratio": 0.58,
-      "vol_dias": 4,
-      "n_fondos": 0,
-      "insiders_neto_usd": 0.0
-    }
-  ],
-  "vigilancia": [
-    {
-      "ticker": "TRGP",
-      "sector": "Energy",
-      "precio": 280.55,
-      "rsi": 45.1,
-      "rsi_dias": 14,
-      "macd_dias": 8,
+      "precio": 168.39,
+      "rsi": 48.8,
+      "rsi_dias": 5,
+      "macd_dias": 2,
       "n_fondos": 0
     }
   ],
