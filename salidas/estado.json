@@ -1,44 +1,39 @@
 {
   "version": 1,
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "corrida_ok": true,
-  "embudo": "entrada 14/177 | setups 0 | vigilancia 4 | sectores 0",
-  "setups": [],
-  "vigilancia": [
+  "embudo": "entrada 9/177 | setups 1 | vigilancia 2 | sectores 0",
+  "setups": [
     {
       "ticker": "XOM",
       "sector": "Energy",
-      "precio": 161.5,
-      "rsi": 43.2,
-      "rsi_dias": 4,
-      "macd_dias": null,
-      "n_fondos": 0
-    },
+      "precio": 164.03,
+      "rsi": 48.2,
+      "rsi_dias": 6,
+      "macd_dias": 0,
+      "vol_ratio": 0.23,
+      "vol_dias": 2,
+      "n_fondos": 0,
+      "insiders_neto_usd": 0.0
+    }
+  ],
+  "vigilancia": [
     {
-      "ticker": "VRTX",
-      "sector": "Healthcare",
-      "precio": 517.73,
-      "rsi": 43.8,
-      "rsi_dias": null,
-      "macd_dias": 2,
-      "n_fondos": 0
-    },
-    {
-      "ticker": "VLO",
+      "ticker": "XLE",
       "sector": "Energy",
-      "precio": 339.65,
-      "rsi": 40.6,
-      "rsi_dias": 1,
-      "macd_dias": null,
+      "precio": 63.85,
+      "rsi": 53.1,
+      "rsi_dias": 6,
+      "macd_dias": 1,
       "n_fondos": 0
     },
     {
-      "ticker": "PLTR",
-      "sector": "Technology",
-      "precio": 168.39,
-      "rsi": 48.8,
-      "rsi_dias": 5,
-      "macd_dias": 2,
+      "ticker": "VDE",
+      "sector": "Energy",
+      "precio": 177.46,
+      "rsi": 53.0,
+      "rsi_dias": 6,
+      "macd_dias": 1,
       "n_fondos": 0
     }
   ],
