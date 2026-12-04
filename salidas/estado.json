@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "corrida_ok": true,
   "embudo": "entrada 12/177 | setups 1 | vigilancia 4 | sectores 0",
   "setups": [
@@ -11,7 +11,7 @@
       "rsi": 43.4,
       "rsi_dias": 7,
       "macd_dias": 1,
-      "vol_ratio": 0.54,
+      "vol_ratio": 0.66,
       "vol_dias": 3,
       "n_fondos": 0,
       "insiders_neto_usd": 0.0
