@@ -1,57 +1,66 @@
 {
   "version": 1,
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-05",
   "corrida_ok": true,
-  "embudo": "entrada 12/177 | setups 1 | vigilancia 4 | sectores 0",
+  "embudo": "entrada 10/177 | setups 1 | vigilancia 5 | sectores 0",
   "setups": [
     {
       "ticker": "XOM",
       "sector": "Energy",
-      "precio": 161.37,
-      "rsi": 43.4,
-      "rsi_dias": 7,
-      "macd_dias": 1,
-      "vol_ratio": 0.66,
-      "vol_dias": 3,
+      "precio": 162.3,
+      "rsi": 45.4,
+      "rsi_dias": 8,
+      "macd_dias": 2,
+      "vol_ratio": 0.76,
+      "vol_dias": 4,
       "n_fondos": 0,
       "insiders_neto_usd": 0.0
     }
   ],
   "vigilancia": [
     {
+      "ticker": "PFE",
+      "sector": "Healthcare",
+      "precio": 28.86,
+      "rsi": 53.3,
+      "rsi_dias": 8,
+      "macd_dias": 0,
+      "n_fondos": 0
+    },
+    {
       "ticker": "EOG",
       "sector": "Energy",
-      "precio": 149.75,
-      "rsi": 47.0,
+      "precio": 149.91,
+      "rsi": 47.4,
       "rsi_dias": null,
-      "macd_dias": 1,
+      "macd_dias": 2,
       "n_fondos": 0
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
-      "precio": 62.83,
-      "rsi": 48.4,
-      "rsi_dias": 7,
-      "macd_dias": 2,
-      "n_fondos": 0
-    },
-    {
-      "ticker": "CVX",
-      "sector": "Energy",
-      "precio": 212.33,
-      "rsi": 48.5,
-      "rsi_dias": null,
-      "macd_dias": 2,
+      "precio": 62.91,
+      "rsi": 48.8,
+      "rsi_dias": 8,
+      "macd_dias": 3,
       "n_fondos": 0
     },
     {
       "ticker": "VDE",
       "sector": "Energy",
-      "precio": 174.34,
+      "precio": 174.36,
       "rsi": 48.0,
-      "rsi_dias": 7,
-      "macd_dias": 2,
+      "rsi_dias": 8,
+      "macd_dias": 3,
+      "n_fondos": 0
+    },
+    {
+      "ticker": "CVX",
+      "sector": "Energy",
+      "precio": 212.31,
+      "rsi": 48.4,
+      "rsi_dias": null,
+      "macd_dias": 3,
       "n_fondos": 0
     }
   ],
