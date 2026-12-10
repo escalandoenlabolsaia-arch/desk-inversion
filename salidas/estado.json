@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "corrida_ok": true,
-  "embudo": "entrada 8/177 | setups 0 | vigilancia 2 | sectores 0",
+  "embudo": "entrada 9/177 | setups 0 | vigilancia 2 | sectores 0",
   "setups": [],
   "vigilancia": [
     {
-      "ticker": "PFE",
-      "sector": "Healthcare",
-      "precio": 28.73,
-      "rsi": 51.4,
-      "rsi_dias": 10,
-      "macd_dias": 2,
+      "ticker": "XOM",
+      "sector": "Energy",
+      "precio": 163.31,
+      "rsi": 47.9,
+      "rsi_dias": 11,
+      "macd_dias": 5,
       "n_fondos": 0
     },
     {
-      "ticker": "XOM",
-      "sector": "Energy",
-      "precio": 162.74,
-      "rsi": 46.6,
-      "rsi_dias": 10,
-      "macd_dias": 4,
+      "ticker": "PFE",
+      "sector": "Healthcare",
+      "precio": 28.37,
+      "rsi": 46.9,
+      "rsi_dias": 11,
+      "macd_dias": 3,
       "n_fondos": 0
     }
   ],
