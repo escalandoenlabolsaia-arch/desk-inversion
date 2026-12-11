@@ -1,26 +1,35 @@
 {
   "version": 1,
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "corrida_ok": true,
-  "embudo": "entrada 9/177 | setups 0 | vigilancia 2 | sectores 0",
+  "embudo": "entrada 12/176 | setups 0 | vigilancia 3 | sectores 0",
   "setups": [],
   "vigilancia": [
     {
-      "ticker": "XOM",
-      "sector": "Energy",
-      "precio": 163.31,
-      "rsi": 47.9,
-      "rsi_dias": 11,
-      "macd_dias": 5,
+      "ticker": "PFE",
+      "sector": "Healthcare",
+      "precio": 28.05,
+      "rsi": 43.3,
+      "rsi_dias": 12,
+      "macd_dias": 4,
       "n_fondos": 0
     },
     {
-      "ticker": "PFE",
+      "ticker": "VHT",
       "sector": "Healthcare",
-      "precio": 28.37,
-      "rsi": 46.9,
-      "rsi_dias": 11,
+      "precio": 333.5,
+      "rsi": 44.3,
+      "rsi_dias": null,
       "macd_dias": 3,
+      "n_fondos": 0
+    },
+    {
+      "ticker": "XOM",
+      "sector": "Energy",
+      "precio": 161.01,
+      "rsi": 43.1,
+      "rsi_dias": 12,
+      "macd_dias": 6,
       "n_fondos": 0
     }
   ],
