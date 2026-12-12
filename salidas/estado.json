@@ -1,35 +1,48 @@
 {
   "version": 1,
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "corrida_ok": true,
-  "embudo": "entrada 12/176 | setups 0 | vigilancia 3 | sectores 0",
-  "setups": [],
+  "embudo": "entrada 12/177 | setups 1 | vigilancia 3 | sectores 1",
+  "setups": [
+    {
+      "ticker": "PSX",
+      "sector": "Energy",
+      "precio": 236.42,
+      "rsi": 36.1,
+      "rsi_dias": 11,
+      "macd_dias": 8,
+      "vol_ratio": 3.17,
+      "vol_dias": 0,
+      "n_fondos": 1,
+      "insiders_neto_usd": 0.0
+    }
+  ],
   "vigilancia": [
+    {
+      "ticker": "COP",
+      "sector": "Energy",
+      "precio": 128.37,
+      "rsi": 33.9,
+      "rsi_dias": 0,
+      "macd_dias": 8,
+      "n_fondos": 0
+    },
     {
       "ticker": "PFE",
       "sector": "Healthcare",
-      "precio": 28.05,
-      "rsi": 43.3,
-      "rsi_dias": 12,
-      "macd_dias": 4,
+      "precio": 27.82,
+      "rsi": 40.8,
+      "rsi_dias": 13,
+      "macd_dias": 5,
       "n_fondos": 0
     },
     {
       "ticker": "VHT",
       "sector": "Healthcare",
-      "precio": 333.5,
-      "rsi": 44.3,
+      "precio": 333.28,
+      "rsi": 44.1,
       "rsi_dias": null,
-      "macd_dias": 3,
-      "n_fondos": 0
-    },
-    {
-      "ticker": "XOM",
-      "sector": "Energy",
-      "precio": 161.01,
-      "rsi": 43.1,
-      "rsi_dias": 12,
-      "macd_dias": 6,
+      "macd_dias": 4,
       "n_fondos": 0
     }
   ],
