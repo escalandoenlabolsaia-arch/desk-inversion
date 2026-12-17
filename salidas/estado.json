@@ -1,25 +1,16 @@
 {
   "version": 1,
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "corrida_ok": true,
-  "embudo": "entrada 14/177 | setups 0 | vigilancia 2 | sectores 0",
+  "embudo": "entrada 14/177 | setups 0 | vigilancia 1 | sectores 0",
   "setups": [],
   "vigilancia": [
     {
-      "ticker": "COP",
-      "sector": "Energy",
-      "precio": 125.27,
-      "rsi": 30.3,
-      "rsi_dias": 0,
-      "macd_dias": 9,
-      "n_fondos": 0
-    },
-    {
-      "ticker": "PFE",
-      "sector": "Healthcare",
-      "precio": 27.96,
-      "rsi": 42.9,
-      "rsi_dias": 14,
+      "ticker": "AMT",
+      "sector": "Real Estate",
+      "precio": 195.61,
+      "rsi": 64.1,
+      "rsi_dias": null,
       "macd_dias": 6,
       "n_fondos": 0
     }
