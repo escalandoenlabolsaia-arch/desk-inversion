@@ -1,61 +1,65 @@
 {
   "version": 1,
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "corrida_ok": true,
-  "embudo": "entrada 12/177 | setups 0 | vigilancia 6 | sectores 0",
-  "setups": [],
+  "embudo": "entrada 12/177 | setups 1 | vigilancia 5 | sectores 0",
+  "setups": [
+    {
+      "ticker": "MDT",
+      "sector": "Healthcare",
+      "precio": 93.34,
+      "rsi": 48.0,
+      "rsi_dias": 9,
+      "macd_dias": 1,
+      "vol_ratio": 0.51,
+      "vol_dias": 3,
+      "n_fondos": 0,
+      "insiders_neto_usd": 0.0
+    }
+  ],
   "vigilancia": [
     {
       "ticker": "ISRG",
       "sector": "Healthcare",
-      "precio": 429.9,
-      "rsi": 55.2,
+      "precio": 436.0,
+      "rsi": 57.9,
       "rsi_dias": null,
-      "macd_dias": 1,
+      "macd_dias": 3,
       "n_fondos": 0
     },
     {
-      "ticker": "AAPL",
-      "sector": "Technology",
-      "precio": 342.01,
-      "rsi": 49.4,
-      "rsi_dias": 3,
-      "macd_dias": null,
-      "n_fondos": 1
-    },
-    {
-      "ticker": "MDT",
-      "sector": "Healthcare",
-      "precio": 92.7,
-      "rsi": 42.7,
-      "rsi_dias": 7,
-      "macd_dias": null,
-      "n_fondos": 0
-    },
-    {
-      "ticker": "GILD",
-      "sector": "Healthcare",
-      "precio": 155.66,
-      "rsi": 35.0,
-      "rsi_dias": 2,
+      "ticker": "MDLZ",
+      "sector": "Consumer Defensive",
+      "precio": 63.27,
+      "rsi": 40.8,
+      "rsi_dias": 4,
       "macd_dias": null,
       "n_fondos": 0
     },
     {
       "ticker": "JNJ",
       "sector": "Healthcare",
-      "precio": 254.43,
-      "rsi": 37.0,
-      "rsi_dias": 2,
+      "precio": 256.17,
+      "rsi": 40.2,
+      "rsi_dias": 4,
+      "macd_dias": null,
+      "n_fondos": 1
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "Technology",
+      "precio": 342.43,
+      "rsi": 49.9,
+      "rsi_dias": 5,
       "macd_dias": null,
       "n_fondos": 1
     },
     {
       "ticker": "KDP",
       "sector": "Consumer Defensive",
-      "precio": 32.62,
-      "rsi": 39.3,
-      "rsi_dias": 3,
+      "precio": 33.16,
+      "rsi": 44.2,
+      "rsi_dias": 5,
       "macd_dias": null,
       "n_fondos": 0
     }
