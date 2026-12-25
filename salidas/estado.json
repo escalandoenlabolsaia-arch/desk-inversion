@@ -1,67 +1,79 @@
 {
   "version": 1,
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "corrida_ok": true,
-  "embudo": "entrada 12/177 | setups 1 | vigilancia 5 | sectores 0",
+  "embudo": "entrada 11/177 | setups 2 | vigilancia 5 | sectores 0",
   "setups": [
+    {
+      "ticker": "AAPL",
+      "sector": "Technology",
+      "precio": 345.67,
+      "rsi": 53.1,
+      "rsi_dias": 6,
+      "macd_dias": 0,
+      "vol_ratio": 0.29,
+      "vol_dias": 4,
+      "n_fondos": 1,
+      "insiders_neto_usd": 0.0
+    },
     {
       "ticker": "MDT",
       "sector": "Healthcare",
-      "precio": 93.34,
-      "rsi": 48.0,
-      "rsi_dias": 9,
-      "macd_dias": 1,
-      "vol_ratio": 0.51,
-      "vol_dias": 3,
+      "precio": 94.26,
+      "rsi": 51.4,
+      "rsi_dias": 10,
+      "macd_dias": 2,
+      "vol_ratio": 0.25,
+      "vol_dias": 4,
       "n_fondos": 0,
       "insiders_neto_usd": 0.0
     }
   ],
   "vigilancia": [
     {
-      "ticker": "ISRG",
+      "ticker": "VHT",
       "sector": "Healthcare",
-      "precio": 436.0,
-      "rsi": 57.9,
+      "precio": 337.05,
+      "rsi": 54.6,
       "rsi_dias": null,
-      "macd_dias": 3,
+      "macd_dias": 0,
       "n_fondos": 0
     },
     {
       "ticker": "MDLZ",
       "sector": "Consumer Defensive",
-      "precio": 63.27,
-      "rsi": 40.8,
-      "rsi_dias": 4,
+      "precio": 63.89,
+      "rsi": 45.5,
+      "rsi_dias": 5,
+      "macd_dias": null,
+      "n_fondos": 0
+    },
+    {
+      "ticker": "ISRG",
+      "sector": "Healthcare",
+      "precio": 438.28,
+      "rsi": 58.9,
+      "rsi_dias": null,
+      "macd_dias": 4,
+      "n_fondos": 0
+    },
+    {
+      "ticker": "KDP",
+      "sector": "Consumer Defensive",
+      "precio": 33.41,
+      "rsi": 46.5,
+      "rsi_dias": 6,
       "macd_dias": null,
       "n_fondos": 0
     },
     {
       "ticker": "JNJ",
       "sector": "Healthcare",
-      "precio": 256.17,
-      "rsi": 40.2,
-      "rsi_dias": 4,
-      "macd_dias": null,
-      "n_fondos": 1
-    },
-    {
-      "ticker": "AAPL",
-      "sector": "Technology",
-      "precio": 342.43,
-      "rsi": 49.9,
+      "precio": 257.76,
+      "rsi": 43.1,
       "rsi_dias": 5,
       "macd_dias": null,
       "n_fondos": 1
-    },
-    {
-      "ticker": "KDP",
-      "sector": "Consumer Defensive",
-      "precio": 33.16,
-      "rsi": 44.2,
-      "rsi_dias": 5,
-      "macd_dias": null,
-      "n_fondos": 0
     }
   ],
   "insiders_universo": []
