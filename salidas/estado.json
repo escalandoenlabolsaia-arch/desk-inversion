@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "corrida_ok": true,
   "embudo": "entrada 12/177 | setups 0 | vigilancia 6 | sectores 0",
   "setups": [],
@@ -8,55 +8,55 @@
     {
       "ticker": "VHT",
       "sector": "Healthcare",
-      "precio": 334.71,
-      "rsi": 50.6,
+      "precio": 332.95,
+      "rsi": 47.7,
       "rsi_dias": null,
-      "macd_dias": 3,
-      "n_fondos": 0
-    },
-    {
-      "ticker": "AAPL",
-      "sector": "Technology",
-      "precio": 339.98,
-      "rsi": 46.8,
-      "rsi_dias": 9,
-      "macd_dias": 3,
-      "n_fondos": 1
-    },
-    {
-      "ticker": "WMT",
-      "sector": "Consumer Defensive",
-      "precio": 123.3,
-      "rsi": 47.8,
-      "rsi_dias": 9,
-      "macd_dias": 1,
-      "n_fondos": 0
-    },
-    {
-      "ticker": "MDT",
-      "sector": "Healthcare",
-      "precio": 92.99,
-      "rsi": 46.6,
-      "rsi_dias": 13,
-      "macd_dias": 5,
+      "macd_dias": 4,
       "n_fondos": 0
     },
     {
       "ticker": "JNJ",
       "sector": "Healthcare",
-      "precio": 257.93,
-      "rsi": 43.9,
-      "rsi_dias": 8,
-      "macd_dias": 2,
+      "precio": 257.09,
+      "rsi": 42.6,
+      "rsi_dias": 9,
+      "macd_dias": 3,
       "n_fondos": 1
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "Technology",
+      "precio": 337.33,
+      "rsi": 44.1,
+      "rsi_dias": 10,
+      "macd_dias": 4,
+      "n_fondos": 1
+    },
+    {
+      "ticker": "WMT",
+      "sector": "Consumer Defensive",
+      "precio": 123.21,
+      "rsi": 47.4,
+      "rsi_dias": 10,
+      "macd_dias": 2,
+      "n_fondos": 0
     },
     {
       "ticker": "KDP",
       "sector": "Consumer Defensive",
-      "precio": 33.09,
-      "rsi": 44.0,
-      "rsi_dias": 9,
-      "macd_dias": 2,
+      "precio": 33.01,
+      "rsi": 43.3,
+      "rsi_dias": 10,
+      "macd_dias": 3,
+      "n_fondos": 0
+    },
+    {
+      "ticker": "MDT",
+      "sector": "Healthcare",
+      "precio": 92.6,
+      "rsi": 45.1,
+      "rsi_dias": 14,
+      "macd_dias": 6,
       "n_fondos": 0
     }
   ],
